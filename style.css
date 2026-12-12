@@ -1,0 +1,22 @@
+@font-face{font-family:LB;src:url(lb-400.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:LB;src:url(lb-400i.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:LB;src:url(lb-700.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
+*{box-sizing:border-box}
+html{background:#140d08}
+body{margin:0;color:#e9dcc2;font:17px/1.65 LB,"Iowan Old Style",Baskerville,Georgia,serif;
+  background:radial-gradient(ellipse at 50% 0,rgba(255,190,110,.16),transparent 60%) #140d08;min-height:100vh}
+main{max-width:640px;margin:0 auto;padding:40px 22px 64px}
+a{color:#f0c879}
+a:hover{color:#ffe0a3}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none;color:#f3e2bd;margin-bottom:34px}
+.brand img{width:52px;height:52px;border-radius:12px;box-shadow:0 4px 14px rgba(0,0,0,.5)}
+.brand span{font-size:18px;letter-spacing:.06em;font-variant:small-caps}
+h1{font-weight:700;color:#f3e2bd;font-size:30px;line-height:1.25;margin:0 0 6px}
+.sub{font-style:italic;color:#c9b58e;margin:0 0 30px}
+h2{font-size:19px;color:#f3e2bd;margin:32px 0 6px}
+p,li{color:#e2d3b6}
+.hero{width:100%;border-radius:14px;display:block;margin:0 0 28px;box-shadow:0 10px 30px rgba(0,0,0,.55)}
+.rule{height:1px;background:linear-gradient(90deg,transparent,#a8874f,transparent);margin:40px 0 20px}
+.links{display:flex;gap:22px;flex-wrap:wrap}
+footer{font-size:14px;color:#9a8766;margin-top:12px}
+.mail{display:inline-block;margin-top:6px;padding:12px 20px;border:1px solid #a8874f;border-radius:10px;text-decoration:none;font-size:18px}
