@@ -20,3 +20,5 @@ p,li{color:#e2d3b6}
 .links{display:flex;gap:22px;flex-wrap:wrap}
 footer{font-size:14px;color:#9a8766;margin-top:12px}
 .mail{display:inline-block;margin-top:6px;padding:12px 20px;border:1px solid #a8874f;border-radius:10px;text-decoration:none;font-size:18px}
+.store{background:#e8d5a8;color:#1a120a;border-color:#e8d5a8;font-weight:700}
+.store:hover{background:#f3e2bd;color:#1a120a}
